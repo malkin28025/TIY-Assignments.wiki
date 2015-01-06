@@ -1,1 +1,3 @@
+The Ruby stuff, although not second nature by any means. It was of great relief that I wasn't the only person who has a glaring opportunity when ti comes to github. The early afternoon tutorial was of great benefit and I feel that I at least am better prepared to complete those deliverables.  
+
 In this morning lesson, I was familiar with most of the topics broached which was a very good thing! The pre-work seemed overwhelming at times as there seemed to be so much that I didn't know and how could I possibly remember everything. However it appears that Ruby has multiple ways of performing the same function. So that will help in finding which versions or methods will work for me. Repetition through the assignments should also help.
