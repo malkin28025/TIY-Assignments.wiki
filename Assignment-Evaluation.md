@@ -1,3 +1,8 @@
+Just like yesterday I feel confident in my understanding of the material covered in class. And once again I am dreading tonight's assignment! Although not as much as I have in the days prior. Giving me some sort of structure or format to emulate or build on should help me immensely. We'll see how it goes!!!
+
+I am also excited to have assignments that our concentrated own Ruby. Although I am far from being confident in implementing Ruby, the concepts introduced are what I consider to be a personal strength. Can't wait to get my feet wet with the developing process.
+
+
 After the review this morning and speaking with Brian, I feel much more comfortable with github! As stated before I felt completely lost and was afraid I would fall behind the class. (Even more than I already am!!!) However after being coached step by step I began to grasp the concepts. And the "learn Git Branching' tutorial helped even more. Although I probably move at a sloth like pace, my goal is to complete all the github deliverables that have yet to be completed.
 
 Once again I felt fairly comfortable with the Ruby lesson. I am familiar with everything that was covered however again only have the concepts and couldn't execute without notes or my books. Ivan brought up a good point that he thought we would be spending more time in the beginning covering more rudimentary aspects including types of methods and different types of syntax references and what they are, and why they are used.
