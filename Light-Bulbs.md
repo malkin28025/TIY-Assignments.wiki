@@ -1,3 +1,5 @@
+The good news is through the exercises as well as during the lecture, I am beginning to ID patters, and follow the line of logic. Also getting some code that is related to our assignments is a big plus as I can use it as a blueprint for the assignment. With regards to our assignments, I find myself wasting a lot of time and energy as I don't know where to start.
+
 The "Roman Numeral" exercise was maybe the first time I felt like I actually belonged in the same room as my fellow classmates. As we went through the exercise I was able to follow the process and actually look ahead and derive what the next steps would be...and getting most of those correct! 
 
 The Ruby stuff, although not second nature by any means. It was of great relief that I wasn't the only person who has a glaring opportunity when ti comes to github. The early afternoon tutorial was of great benefit and I feel that I at least am better prepared to complete those deliverables.  
