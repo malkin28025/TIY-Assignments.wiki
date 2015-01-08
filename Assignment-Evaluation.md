@@ -1,6 +1,5 @@
 Because it was lighter, I was able to focus better on our assignment for last night. Although I didn't get too far into the coding as something came up and I ran out of time, I started to identify some patterns so my code may be ugly and long, however I feel very confident in dealing the coding exercises for last night..with the exception of the factorial. 
 
-
 Just like yesterday I feel confident in my understanding of the material covered in class. And once again I am dreading tonight's assignment! Although not as much as I have in the days prior. Giving me some sort of structure or format to emulate or build on should help me immensely. We'll see how it goes!!!
 
 I am also excited to have assignments that our concentrated own Ruby. Although I am far from being confident in implementing Ruby, the concepts introduced are what I consider to be a personal strength. Can't wait to get my feet wet with the developing process.
