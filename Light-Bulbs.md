@@ -1,3 +1,6 @@
+Hopefully the github issues are now behind me. On Friday I had Ari walk me through the class expectations and while I feel very confident in my knowledge of the concepts, the the tasks performed, the how is almost there, the why is there,... it just comes down as I hate the tool. As someone who comes from a productivity perspective, the whole process screams to be streamlined. So through Ivan I have found a way of performing the same actions using a something that is closer related to some tools I have used in the past. I understand this is THE tool that I must use in class, and I hope this adjustment will garned better results.
+
+
 The good news is through the exercises as well as during the lecture, I am beginning to ID patters, and follow the line of logic. Also getting some code that is related to our assignments is a big plus as I can use it as a blueprint for the assignment. With regards to our assignments, I find myself wasting a lot of time and energy as I don't know where to start.
 
 The "Roman Numeral" exercise was maybe the first time I felt like I actually belonged in the same room as my fellow classmates. As we went through the exercise I was able to follow the process and actually look ahead and derive what the next steps would be...and getting most of those correct! 
