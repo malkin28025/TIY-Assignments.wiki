@@ -1,3 +1,6 @@
+The basics! I am hoping with the long weekend to hit Chris Pine's book again. I read this a couple of times in late November and early December and should have done again closer to the beginning of class as a refresher to be better prepared. 
+
+
 It's a tad frustrating when a question is put forth in class and over half the class responds 'matter-a-factly', while I have no idea what the answer will be. I realize that this is a different language, and the process doesn't happen over night. I remind myself that my peers have more experience with the subject matter, however not knowing is still frustrating. Would it have been better starting with a remedial class where everyone started at the same level? Just venting. 
 
 I want even enter the words, however nothing has changed since the beginning of the week. Again I understand the concept of github and why it is of importance, I still can not operate the tool. Ivan has given me a tutorial that I will review tonight. And tomorrow I will utilize Ari to go step by step so I can document/ write notes on how to perform everything that is being expected within github. Than use the documentation to complete everything I have yet to turn in. 
